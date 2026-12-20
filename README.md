@@ -1,9 +1,21 @@
 # Odin Recipes
 
-This is a basic recipe website built as part of The Odin Project Foundations curriculum. It consists of a main index page linking to a few individual recipes.
+A simple recipe website showcasing three classic Brazilian desserts, built as the first project of **The Odin Project — Foundations** curriculum.
 
-By completing this project, I will demonstrate:
-- Writing a standard HTML boilerplate
-- Structuring text with headings, paragraphs, and lists
-- Adding relative links and images
-- Tracking changes with Git and writing clear commit messages
+## Live Demo
+
+[View Live Site](https://felipetrino.github.io/odin-recipes/)
+
+## Recipes Included
+
+- **Brazilian Curau** — Creamy sweet corn pudding dusted with cinnamon
+- **Brigadeiro** — Classic Brazilian chocolate fudge truffles
+- **Manjar of the Gods** — Coconut pudding topped with caramelized plum syrup
+
+## Skills Practiced
+
+- Structuring multipage websites with semantic HTML5 (`h1`–`h3` hierarchy, lists, paragraphs)
+- Working with relative paths for internal navigation links and local images
+- Writing descriptive `alt` attributes for accessibility
+- Managing version control with Git and Conventional Commits
+- Deploying a static site with GitHub Pages
